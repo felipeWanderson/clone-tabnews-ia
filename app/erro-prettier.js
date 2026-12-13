@@ -1,1 +1,1 @@
-export const   mensagem = 'mal formatado'
+export const mensagem = "mal formatado";
